@@ -1,0 +1,7 @@
+Welcome to the work- wiki!
+include<stdio.h>
+void main()
+{ int 
+printf("\n Rohit pandey ");
+
+}
